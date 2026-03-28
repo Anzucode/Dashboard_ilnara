@@ -47,7 +47,7 @@ function App() {
           <button onClick={() => setSidebarOpen(!sidebarOpen)} className="md:hidden">
             {sidebarOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
-          <h1 className="text-2xl font-bold">Дашборд Илнара</h1>
+          <h1 className="text-2xl font-bold">Дашборд Ильнара</h1>
           <button onClick={() => setDarkMode(!darkMode)} className="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700">
             {darkMode ? <Sun size={24} /> : <Moon size={24} />}
           </button>
