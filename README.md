@@ -1,42 +1,42 @@
-# Dashboard Ilnara
+# Дашборд Илнара
 
-A modern, responsive dashboard built with React 18, Vite, Tailwind CSS, Recharts, and Framer Motion.
+Современный, адаптивный дашборд, созданный с помощью React 18, Vite, Tailwind CSS, Recharts и Framer Motion.
 
-## Features
+## Особенности
 
-- 🌙 Dark/Light mode toggle
-- 📊 Interactive charts (Bar, Line, Pie)
-- 📱 Fully responsive design
-- 🎨 Smooth animations with Framer Motion
-- 🎯 Modern UI with Tailwind CSS
+- 🌙 Переключение тёмного/светлого режима
+- 📊 Интерактивные графики (столбчатый, линейный, круговой)
+- 📱 Полностью адаптивный дизайн
+- 🎨 Плавные анимации с Framer Motion
+- 🎯 Современный UI с Tailwind CSS
 
-## Tech Stack
+## Технический стек
 
 - **Frontend**: React 18 + TypeScript
-- **Build Tool**: Vite
-- **Styling**: Tailwind CSS
-- **Charts**: Recharts
-- **Icons**: Lucide React
-- **Animations**: Framer Motion
+- **Инструмент сборки**: Vite
+- **Стилизация**: Tailwind CSS
+- **Графики**: Recharts
+- **Иконки**: Lucide React
+- **Анимации**: Framer Motion
 
-## Getting Started
+## Начало работы
 
-1. Clone the repository
-2. Install dependencies: `npm install`
-3. Start the development server: `npm run dev`
-4. Open [http://localhost:5173](http://localhost:5173) in your browser
+1. Клонируйте репозиторий
+2. Установите зависимости: `npm install`
+3. Запустите сервер разработки: `npm run dev`
+4. Откройте [http://localhost:5173](http://localhost:5173) в браузере
 
-## Build for Production
+## Сборка для продакшена
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Deployment
+## Развёртывание
 
-Deploy to Vercel, Netlify, or any static hosting service.
+Разверните на Vercel, Netlify или любом статическом хостинге.
 
-## License
+## Лицензия
 
 MIT
